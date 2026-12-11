@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#101012">
+
+    <title>{% block title %}ORIA STUDIO{% endblock %}</title>
+
+    <link rel="preload" href="{% static 'core/fonts/Vazirmatn-Regular.woff2' %}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{% static 'core/fonts/CormorantGaramond-SemiBold.woff2' %}" as="font" type="font/woff2" crossorigin>
+
+    <link rel="stylesheet" href="{% static 'core/css/main.css' %}">
+
+    {% block extra_head %}{% endblock %}
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">پرش به محتوای اصلی</a>
+
+    {% block header %}{% endblock %}
+
+    <main id="main-content" tabindex="-1">
+        {% block content %}{% endblock %}
+    </main>
+
+    {% block footer %}{% endblock %}
+
+    <script src="{% static 'core/js/main.js' %}" defer></script>
+</body>
+</html>

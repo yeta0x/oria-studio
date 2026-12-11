@@ -1,0 +1,182 @@
+{% extends "core/base.html" %}
+
+{% block title %}صفحه اصلی | ORIA STUDIO{% endblock %}
+
+{% block header %}
+<header class="site-header">
+    <div class="container site-header__inner">
+
+        <a class="brand" href="{% url 'core:home' %}" lang="en" dir="ltr">
+            ORIA STUDIO
+        </a>
+
+        <button class="nav-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="primary-nav">
+            منو
+        </button>
+
+        <nav id="primary-nav" class="site-nav" aria-label="منوی اصلی">
+            <ul class="site-nav__list">
+                <li><a class="site-nav__link" href="#about">درباره استودیو</a></li>
+                <li><a class="site-nav__link" href="#products">محصولات</a></li>
+                <li><a class="site-nav__link" href="#contact">تماس</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+{% endblock %}
+
+
+{% block content %}
+
+<section class="hero" aria-labelledby="hero-title">
+    <div class="container hero__inner">
+
+        <div class="hero__content">
+            <p class="eyebrow">اشیای هنری دست‌ساز</p>
+
+            <h1 id="hero-title" class="hero__title">
+                هنرِ دست‌ساز، با روحی کلاسیک و تاریک
+            </h1>
+
+            <p class="hero__text">
+                مجسمه، جاشمعی، قاب و اشیای دکوراتیو با الهام از زیبایی‌شناسی گوتیک و کلاسیک.
+            </p>
+
+            <div class="hero__actions">
+                <a class="button button--primary" href="#products">
+                    مشاهده محصولات
+                </a>
+
+                <a class="button button--secondary" href="#about">
+                    درباره استودیو
+                </a>
+            </div>
+        </div>
+
+        <div class="hero__media" aria-hidden="true">
+            جایگاه عکس اثر
+        </div>
+
+    </div>
+</section>
+
+
+<section id="about" class="section section--alt" aria-labelledby="about-title">
+    <div class="container">
+
+        <h2 id="about-title" class="section__title">
+            درباره استودیو
+        </h2>
+
+        <p class="section__lead">
+            معرفی هنری استودیو، روند ساخت آثار و الهام‌های پشت آن‌ها.
+        </p>
+
+    </div>
+</section>
+
+
+<section id="products" class="section" aria-labelledby="products-title">
+    <div class="container">
+
+        <h2 id="products-title" class="section__title">
+            محصولات
+        </h2>
+
+        <p class="section__lead">
+            مجموعه‌ای از آثار دست‌ساز ORIA STUDIO
+        </p>
+
+        <ul class="product-grid">
+
+            <li>
+                <article class="product-card">
+                    <div class="product-card__media" aria-hidden="true">
+                        عکس محصول
+                    </div>
+
+                    <div class="product-card__body">
+                        <h3 class="product-card__title">
+                            مجسمهٔ دست اسکلتی
+                        </h3>
+                    </div>
+                </article>
+            </li>
+
+
+            <li>
+                <article class="product-card">
+                    <div class="product-card__media" aria-hidden="true">
+                        عکس محصول
+                    </div>
+
+                    <div class="product-card__body">
+                        <h3 class="product-card__title">
+                            جاشمعی مشکی
+                        </h3>
+                    </div>
+                </article>
+            </li>
+
+
+            <li>
+                <article class="product-card">
+                    <div class="product-card__media" aria-hidden="true">
+                        عکس محصول
+                    </div>
+
+                    <div class="product-card__body">
+                        <h3 class="product-card__title">
+                            قاب عکس سبک آنتیک
+                        </h3>
+                    </div>
+                </article>
+            </li>
+
+
+            <li>
+                <article class="product-card">
+                    <div class="product-card__media" aria-hidden="true">
+                        عکس محصول
+                    </div>
+<div class="product-card__body">
+                        <h3 class="product-card__title">
+                            شیء دکوراتیو گوتیک
+                        </h3>
+                    </div>
+                </article>
+            </li>
+
+        </ul>
+
+    </div>
+</section>
+
+{% endblock %}
+
+
+{% block footer %}
+<footer id="contact" class="site-footer">
+
+    <div class="container site-footer__inner">
+
+        <p class="site-footer__brand" lang="en" dir="ltr">
+            ORIA STUDIO
+        </p>
+
+        <p class="site-footer__text">
+            اطلاعات تماس و شبکه‌های اجتماعی در این بخش قرار می‌گیرند.
+        </p>
+
+        <p class="site-footer__text" lang="en" dir="ltr">
+            © ORIA STUDIO
+        </p>
+
+    </div>
+
+</footer>
+{% endblock %}
